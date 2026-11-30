@@ -2,7 +2,7 @@
 { "url": "https://gitee.com/willow-drifting-wind/iptv/raw/master/0/zy26.json", "name": "自用纯采集" },
 { "url": "https://gitee.com/willow-drifting-wind/iptv/raw/master/0/jiuyue.json", "name": "自用九月" },
 { "url": "https://gitee.com/willow-drifting-wind/iptv/raw/master/0/xiaosa.json", "name": "自用潇洒" },
-{ "url": "https://gitee.com/willow-drifting-wind/iptv/raw/master/0/.json", "name": "饭太硬1" },
+{ "url": "https://gitee.com/willow-drifting-wind/iptv/raw/master/0/xiaoer.json", "name": "饭太硬1" },
 { "url": "https://gitee.com/willow-drifting-wind/iptv/raw/master/0/zy26.json", "name": "饭太硬1" },
 { "url": "https://gitee.com/willow-drifting-wind/iptv/raw/master/0/zy26.json", "name": "饭太硬1" },
 { "url": "http://www.饭太硬.net/tv", "name": "饭太硬1" },
