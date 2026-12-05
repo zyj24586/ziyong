@@ -1,0 +1,11 @@
+0340[785x576],http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226339/index.m3u8
+1202[1920x1080],http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227201/index.m3u8
+1223[1920x1080],http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227222/index.m3u8
+1241[1920x1080],http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227240/index.m3u8
+1330[1024x576],http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227329/index.m3u8
+1382[3840x2160],http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227381/index.m3u8
+1541[3840x2160],http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227540/index.m3u8
+1543[3840x2160],http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227542/index.m3u8
+1545[3840x2160],http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227544/index.m3u8
+1547[3840x2160],http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227546/index.m3u8
+1553[3840x2160],http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227552/index.m3u8
