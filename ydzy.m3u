@@ -59,7 +59,6 @@ CCTV7,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226486/index.m3u8
 CCTV7,http://charging-rh.ha.chinamobile.com/gitv_live/G_CCTV-7-HD-265-5M/G_CCTV-7-HD-265-5M.m3u8
 CCTV7,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226935/1.m3u8?fmt=ts2hls
 CCTV7,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226678/index.m3u8
-CCTV7,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227474/index.m3u8
 CCTV8,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226484/index.m3u8
 CCTV8,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226687/index.m3u8
 CCTV8,http://charging-rh.ha.chinamobile.com/gitv_live/G_CCTV-8-HD-265-5M/G_CCTV-8-HD-265-5M.m3u8
@@ -105,7 +104,6 @@ CCTV17,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226630/index.m3u
 CCTV17,http://charging-rh.ha.chinamobile.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 CCTV17,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226954/1.m3u8?fmt=ts2hls
 CCTV17,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226473/index.m3u8
-CCTV17,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227478/index.m3u8
 CCTV4K,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227382/index.m3u8
 CCTV4K,http://charging-rh.ha.chinamobile.com/gitv_live/G_CCTV-4K-HD/G_CCTV-4K-HD.m3u8
 CCTV4K,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227426/index.m3u8
@@ -672,6 +670,8 @@ CHC影迷电影,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227522/
 地址无效,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227180/index.m3u8
 地址无效,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227240/index.m3u8
 地址无效,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226344/index.m3u8
+地址无效,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227478/index.m3u8
+地址无效,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227474/index.m3u8
 
 播放一会就卡,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226897/1.m3u8?fmt=ts2hls
 播放一会就卡,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227331/index.m3u8
