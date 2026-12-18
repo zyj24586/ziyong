@@ -5,7 +5,6 @@ CCTV1,http://123.160.30.14:6610/PLTV1/40/index.m3u8?icpid=dxrm1
 CCTV1,http://219.150.217.47:6610/PLTV1/40/index.m3u8?icpid=dxrm1
 CCTV1,http://219.150.217.47:6610/PLTV2/2680/index.m3u8?icpid=dxrm1
 CCTV1,http://222.85.70.7/PLTV/88888888/224/3221227071/index.m3u8
-CCTV1,http://123.160.108.7:6610/PLTV1/190041/1.m3u8?icpid=dxrm1
 CCTV2,http://123.160.30.14:6610/PLTV1/60/index.m3u8?icpid=dxrm1
 CCTV2,http://219.150.217.47:6610/PLTV1/60/index.m3u8?icpid=dxrm1
 CCTV2,http://222.85.70.7/PLTV/88888888/224/3221227049/index.m3u8
@@ -318,6 +317,7 @@ CGTN,http://222.85.70.7/PLTV/88888888/224/3221227075/index.m3u8
 洛阳新安,http://123.160.108.15:6610/PLTV1/190043/1.m3u8?
 洛阳嵩县,http://219.150.217.47:6610/PLTV2/3900/index.m3u8?icpid=dxrm1
 洛阳伊川,http://219.150.217.47:6610/PLTV2/2600/index.m3u8?icpid=dxrm1
+洛阳洛宁,http://123.160.108.7:6610/PLTV1/190041/1.m3u8?icpid=dxrm1
 平顶山新闻,http://219.150.217.47:6610/PLTV1/1900/index.m3u8?icpid=dxrm1
 平顶山新闻,http://123.160.30.14:6610/PLTV1/1900/index.m3u8?icpid=dxrm1
 平顶山城市,http://123.160.30.14:6610/PLTV1/1920/index.m3u8?icpid=dxrm1
