@@ -28,8 +28,8 @@
       "filterable": 1
     },
     {
-      "key": "大奶子",
-      "name": "大奶子",
+      "key": "大个",
+      "name": "大个",
       "type": 1,
       "api": "https://apidanaizi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
@@ -83,7 +83,7 @@
     },
     {
       "key": "yutu",
-      "name": "玉兔",
+      "name": "玉兔2",
       "type": 1,
       "api": "https://yutuzy10.com/api.php/provide/vod",
       "searchable": 1,
@@ -92,7 +92,7 @@
     },
     {
       "key": "msnii",
-      "name": "美少女资源站",
+      "name": "资源站1",
       "type": 1,
       "api": "https://www.msnii.com/api/json.php",
       "searchable": 1,
@@ -101,7 +101,7 @@
     },
     {
       "key": "xrbsp",
-      "name": "淫水机资源站",
+      "name": "资源站2",
       "type": 1,
       "api": "https://www.xrbsp.com/api/json.php",
       "searchable": 1,
@@ -110,7 +110,7 @@
     },
     {
       "key": "gdlsp",
-      "name": "香奶儿资源站",
+      "name": "资源站3",
       "type": 1,
       "api": "https://www.gdlsp.com/api/json.php",
       "searchable": 1,
@@ -119,7 +119,7 @@
     },
      {
       "key": "pgxdy",
-      "name": "黄AV资源站",
+      "name": "资源站4",
       "type": 1,
       "api": "https://www.pgxdy.com/api/json.php",
       "searchable": 1,
