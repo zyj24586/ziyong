@@ -1,6 +1,7 @@
-//原地址http://lg.cmvip.cn/cy/cy.json
+//原地址https://www.gitlink.org.cn/cykj/cy
 {
-  "spider": "http://lg.cmvip.cn/cy/spider.jar;md5;558f10de4d206d1b5a15a4db6fad874c",
+  "spider": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/spider.jar?ref=master;md5;48c01f41f2295c2fae7ce86df4d5bd68",
+  "wallpaper": "https://t.alcy.cc/pc",
   "logo": "https://q1.qlogo.cn/g?b=qq&nk=1838555724&s=640",
   "sites": [
     {
@@ -22,19 +23,6 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0
-    },
-    {
-      "key": "cy_about",
-      "name": "初忆┃关于",
-      "type": 3,
-      "api": "csp_About",
-      "group": "关于",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "ext": {
-        "api_version": "v133"
-      }
     },
     {
       "key": "cy_fourkmp",
@@ -61,16 +49,6 @@
       "name": "初忆┃MiNO4K",
       "type": 3,
       "api": "csp_MiNO",
-      "group": "4K",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cy_fengye4k",
-      "name": "初忆┃枫叶4K",
-      "type": 3,
-      "api": "csp_Fengqi4K",
       "group": "4K",
       "searchable": 1,
       "quickSearch": 1,
@@ -127,16 +105,6 @@
       "filterable": 1
     },
     {
-      "key": "cy_yingtan",
-      "name": "初忆┃影探4K",
-      "type": 3,
-      "api": "csp_Yingtan",
-      "group": "4K",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cy_tiantang",
       "name": "初忆┃天堂4K",
       "type": 3,
@@ -167,10 +135,160 @@
       "filterable": 1
     },
     {
+      "key": "cy_kakayingshi",
+      "name": "初忆┃咖啡4K",
+      "type": 3,
+      "api": "csp_KaFei4K",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_huayi",
+      "name": "初忆┃华谊4K",
+      "type": 3,
+      "api": "csp_HuaYi4K",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_juzhi",
+      "name": "初忆┃橘汁4K",
+      "type": 3,
+      "api": "csp_JuZhi4K",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_bubu",
+      "name": "初忆┃布布4K",
+      "type": 3,
+      "api": "csp_BuBu4K",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_emby",
+      "name": "初忆┃Emby4K",
+      "type": 3,
+      "api": "csp_Emby",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_duoduo",
+      "name": "初忆┃多多4K",
+      "type": 3,
+      "api": "csp_DuoDuo",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_yezi",
+      "name": "初忆┃椰子4K",
+      "type": 3,
+      "api": "csp_YeZi",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_pomo4k",
+      "name": "初忆┃Pomo4K",
+      "type": 3,
+      "api": "csp_Pomo4K",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cy_muou4k",
       "name": "初忆┃木偶4K",
       "type": 3,
       "api": "csp_MuOu4K",
+      "group": "网盘",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_hjpan",
+      "name": "初忆┃花卷",
+      "type": 3,
+      "api": "csp_HuaJuanPan",
+      "group": "网盘",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_kypan",
+      "name": "初忆┃快映",
+      "type": 3,
+      "api": "csp_KuaiYingPan",
+      "group": "网盘",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_wopan",
+      "name": "初忆┃玩偶",
+      "type": 3,
+      "api": "csp_WanOuPan",
+      "group": "网盘",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_ogpan",
+      "name": "初忆┃欧歌",
+      "type": 3,
+      "api": "csp_OuGePan",
+      "group": "网盘",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_mopan",
+      "name": "初忆┃木偶",
+      "type": 3,
+      "api": "csp_MuOuPan",
+      "group": "网盘",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_ddpan",
+      "name": "初忆┃多多",
+      "type": 3,
+      "api": "csp_DuoDuoPan",
+      "group": "网盘",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_hbpan",
+      "name": "初忆┃虎斑",
+      "type": 3,
+      "api": "csp_HuBanPan",
       "group": "网盘",
       "searchable": 1,
       "quickSearch": 1,
@@ -190,8 +308,28 @@
       "key": "cy_wupingtai",
       "name": "初忆┃官方聚合",
       "type": 3,
-      "api": "csp_WuPingTai",
+      "api": "csp_CyWuPingTai",
       "group": "聚合",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_wangpanjuhe",
+      "name": "初忆┃网盘聚合",
+      "type": 3,
+      "api": "csp_WangPanJuHe",
+      "group": "聚合",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_fengye",
+      "name": "初忆┃枫叶影视",
+      "type": 3,
+      "api": "csp_FengYe",
+      "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -208,7 +346,7 @@
     },
     {
       "key": "cy_qiyou",
-      "name": "初忆┃奇优影院",
+      "name": "初忆┃奇优影视",
       "type": 3,
       "api": "csp_Qiyou",
       "group": "影视",
@@ -221,6 +359,16 @@
       "name": "初忆┃嘀嗒影视",
       "type": 3,
       "api": "csp_Didahd",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_dmxq",
+      "name": "初忆┃大米星球",
+      "type": 3,
+      "api": "csp_DaMiXingQiu",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -301,7 +449,7 @@
       "name": "初忆┃ZIP0",
       "type": 3,
       "api": "csp_Zip0",
-      "group": "综合影视",
+      "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -318,7 +466,7 @@
     },
     {
       "key": "cy_hellosht",
-      "name": "初忆┃K1影院",
+      "name": "初忆┃K1影视",
       "type": 3,
       "api": "csp_Hellosht",
       "group": "影视",
@@ -328,29 +476,9 @@
     },
     {
       "key": "cy_y5",
-      "name": "初忆┃Y5影院",
+      "name": "初忆┃Y5影视",
       "type": 3,
       "api": "csp_Y5",
-      "group": "影视",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cy_bubu",
-      "name": "初忆┃布布",
-      "type": 3,
-      "api": "csp_BuBu",
-      "group": "影视",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cy_dmxq",
-      "name": "初忆┃大米星球",
-      "type": 3,
-      "api": "csp_Dmxq",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -377,30 +505,10 @@
       "filterable": 1
     },
     {
-      "key": "cy_moviehunter",
-      "name": "初忆┃电影猎手",
-      "type": 3,
-      "api": "csp_MovieHunter",
-      "group": "影视",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cy_dbku",
       "name": "初忆┃独播库",
       "type": 3,
       "api": "csp_Dbku",
-      "group": "影视",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cy_duoduo",
-      "name": "初忆┃多多影视",
-      "type": 3,
-      "api": "csp_DuoDuo",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -418,19 +526,9 @@
     },
     {
       "key": "cy_gz",
-      "name": "初忆┃瓜子影视",
+      "name": "初忆┃瓜子2K",
       "type": 3,
       "api": "csp_GZ",
-      "group": "影视",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cy_huayi",
-      "name": "初忆┃华谊影视",
-      "type": 3,
-      "api": "csp_HuaYi",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -451,16 +549,6 @@
       "name": "初忆┃金牌影视",
       "type": 3,
       "api": "csp_JBD",
-      "group": "影视",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cy_juzhi",
-      "name": "初忆┃橘汁影视",
-      "type": 3,
-      "api": "csp_JuZhi",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -527,6 +615,26 @@
       "filterable": 1
     },
     {
+      "key": "cy_rebo",
+      "name": "初忆┃热播APP",
+      "type": 3,
+      "api": "csp_ReBoApp",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_jumi",
+      "name": "初忆┃剧迷APP",
+      "type": 3,
+      "api": "csp_JuMiApp",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cy_rejutv",
       "name": "初忆┃热剧TV",
       "type": 3,
@@ -547,6 +655,16 @@
       "filterable": 1
     },
     {
+      "key": "cy_souju",
+      "name": "初忆┃搜剧AI",
+      "type": 3,
+      "api": "csp_SouJuAI",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cy_tegou",
       "name": "初忆┃特狗影视",
       "type": 3,
@@ -557,20 +675,20 @@
       "filterable": 1
     },
     {
-      "key": "cy_wabibabu",
-      "name": "初忆┃歪比巴卜",
+      "key": "cy_wangfei",
+      "name": "初忆┃网飞TV",
       "type": 3,
-      "api": "csp_WaBiBaBu",
+      "api": "csp_WfTV",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "cy_wangfei",
-      "name": "初忆┃网飞TV",
+      "key": "cy_xiaolu",
+      "name": "初忆┃小鹿快看",
       "type": 3,
-      "api": "csp_WfTV",
+      "api": "csp_XiaoLuKuaiKan",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -638,20 +756,70 @@
       "filterable": 1
     },
     {
-      "key": "cy_yunzhenxiang",
-      "name": "初忆┃云帧享",
+      "key": "cy_zjdr",
+      "name": "初忆┃追剧达人",
       "type": 3,
-      "api": "csp_YunZhenXiang",
+      "api": "csp_Zjdr",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "cy_zjdr",
-      "name": "初忆┃追剧达人",
+      "key": "cy_jqq",
+      "name": "初忆┃剧圈圈",
       "type": 3,
-      "api": "csp_Zjdr",
+      "api": "csp_JuQuanQuan",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_hhk4k",
+      "name": "初忆┃好好看",
+      "type": 3,
+      "api": "csp_HaoHaoKan",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_hudie",
+      "name": "初忆┃蝴蝶影视",
+      "type": 3,
+      "api": "csp_HuDieYingShi",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_moviehunter",
+      "name": "初忆┃电影猎手",
+      "type": 3,
+      "api": "csp_MovieHunter",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_ysdq",
+      "name": "初忆┃影视大全",
+      "type": 3,
+      "api": "csp_YingShiDaQuan",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_tvb",
+      "name": "初忆┃TVB云播",
+      "type": 3,
+      "api": "csp_TvbYunBo",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -751,7 +919,7 @@
       "key": "cy_kafei",
       "name": "初忆┃咖啡体育",
       "type": 3,
-      "api": "https://gitee.com/cycod/tvbox/raw/master/kfty.py",
+      "api": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/kfty.py?ref=master",
       "group": "直播",
       "searchable": 1,
       "quickSearch": 1,
@@ -761,7 +929,7 @@
       "key": "cy_cctv",
       "name": "初忆┃央卫视频",
       "type": 3,
-      "api": "https://gitee.com/cycod/tvbox/raw/master/cctv.py",
+      "api": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/cctv.py?ref=master",
       "group": "直播",
       "searchable": 1,
       "quickSearch": 1,
@@ -789,6 +957,18 @@
     },
     {
       "name": "直播4",
+      "type": "0",
+      "pass": true,
+      "url": "http://xiang.hyperphp.com/quan.txt"
+    },
+    {
+      "name": "直播5",
+      "type": "0",
+      "pass": true,
+      "url": "https://live.zbds.top/tv/iptv4.txt"
+    },
+    {
+      "name": "直播6",
       "type": "0",
       "pass": true,
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/tianze889/dstvupn/refs/heads/main/tvupan.txt"
